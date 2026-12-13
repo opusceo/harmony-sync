@@ -1,0 +1,9 @@
+{
+  "name": "@harmonysync/core",
+  "version": "1.0.0",
+  "description": "Authoritative Harmony Sync core HAR",
+  "main": "Index.ets",
+  "author": "Harmony Sync",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

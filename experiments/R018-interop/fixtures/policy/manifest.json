@@ -1,0 +1,252 @@
+{
+ "cluster": {
+  "K01_plain_no_role": {
+   "description": "field 3 absent (what Syncthing 2.1.2 sends for every role)",
+   "sha256": "0806c07fbbf8e1ab3a867bc5ce071c033b8a5333dc2b22e90418a6bc4177189f",
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "K02_type1_sendonly": {
+   "description": "field 3 = 1 (1.27.2 sendonly / 2.x send-only)",
+   "sha256": "dc9882ece53e9a10da581b9b89a72f4f7692b8ec3690fffd8208303a2e65fdb4",
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "K03_type2_receiveonly": {
+   "description": "field 3 = 2 (2.x receive-only advertised)",
+   "sha256": "5cb7732f75700ebc1da2a18ba235f5aff0099b15c35feea57882898342276429",
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "K04_type3_encrypted": {
+   "description": "field 3 = 3 (2.x receive-encrypted)",
+   "sha256": "d54dbef86b9d366945a981f90cb119a36fbf873f47cd0c15700ba82915eb006c",
+   "expect": [
+    "reject",
+    "unsupported_encrypted"
+   ]
+  },
+  "K05_device_token": {
+   "description": "remote device carries encryption_password_token (works without type field)",
+   "sha256": "e4be4e7b04a8069ca48dd77d018f2e709816704f6aa8e37ae48df7273f6cc7c7",
+   "expect": [
+    "reject",
+    "unsupported_encrypted"
+   ]
+  },
+  "K06_paused": {
+   "description": "field 7 = 1 (1.27.2 paused / 2.x stop_reason PAUSED)",
+   "sha256": "225cfb6762cb91faace78c3ac2ceb32df4979a791ce025410a21a5be5483c8f1",
+   "expect": [
+    "reject",
+    "peer_paused"
+   ]
+  },
+  "K07_wrong_folder": {
+   "description": "different folder id",
+   "sha256": "458c3034685237df9fee831c58c1ddcc6b24823666622a52e3c7ed56a523a5ac",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K08_third_device": {
+   "description": "unknown third device in the folder",
+   "sha256": "2ea6fc1cad4f99b2bb3ebc2e007b5f7a989b0ba0a8defebbe5462c50feafb072",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K09_missing_local": {
+   "description": "local device not listed",
+   "sha256": "d516d4aff235aff36a179604d66e1c72fd75b66d1da0da96d52575767b276f81",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K10_duplicate_device": {
+   "description": "remote listed twice",
+   "sha256": "6b81ff040ccc62e2b10785890e0886b2a405534b658df00cbaddeb78003eeddc",
+   "expect": [
+    "reject",
+    "protocol_error"
+   ]
+  },
+  "K11_two_folders": {
+   "description": "two folders",
+   "sha256": "2d572e5b49d13578642aaa44f25962c9b6e9f91dcd16a1fe240c50b3fd3ba820",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K12_no_folders": {
+   "description": "empty ClusterConfig",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K13_short_device_hash": {
+   "description": "device hash of 31 bytes",
+   "sha256": "6f5851402f397f7bedc9ea00bc3004eb8641a231e84d991dd74267b940c57b0c",
+   "expect": [
+    "reject",
+    "protocol_error"
+   ]
+  },
+  "K14_truncated": {
+   "description": "truncated protobuf",
+   "sha256": "2f30df12fc9e1f40fda25a8f7b3c4aa080e80d4d2133dcb2b763f791b1206aaa",
+   "expect": [
+    "reject",
+    "protocol_error"
+   ]
+  },
+  "K15_type3_and_wrong_folder": {
+   "description": "precedence: identity before encryption",
+   "sha256": "46645a4b7edf13a7598fc6cad227b29b24c40363542d863649c6cea5e383aea6",
+   "expect": [
+    "reject",
+    "identity"
+   ]
+  },
+  "K16_paused_and_token": {
+   "description": "precedence: encryption before paused",
+   "sha256": "421b204875b836d4051e5e5ab076115a43a2580282b005ad82f019620d125152",
+   "expect": [
+    "reject",
+    "unsupported_encrypted"
+   ]
+  },
+  "K17_unknown_folder_fields": {
+   "description": "unknown fields 4-6 / 100 are skipped (1.27.2 ignore_* flags, future fields)",
+   "sha256": "68a15b9c842973d8597796cc420eb401a0a6da4b3464f809e1b36f3dfe4cf8f9",
+   "expect": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "index": {
+  "I01_all_plain": {
+   "description": "3 ordinary files",
+   "sha256": "be6346cb9755a03fddc54460215fecaa951e1eb2c2354f67478d0df4a9339702",
+   "expect": [
+    "accept",
+    "",
+    3,
+    3,
+    0
+   ]
+  },
+  "I02_two_encrypted": {
+   "description": "1 ordinary + file with encrypted(19) + file with encryption_trailer_size(1003)",
+   "sha256": "77da944349eebf98aa9a7512c38c6be060f130ebe4249f473f592ee8b9042411",
+   "expect": [
+    "accept",
+    "",
+    3,
+    1,
+    2
+   ]
+  },
+  "I03_wrong_folder": {
+   "description": "Index for another folder",
+   "sha256": "c73be41e3ef9eb20579778e4b86ad6f82061a1beb2fa32fb10699c0c21f5fb82",
+   "expect": [
+    "reject",
+    "identity",
+    0,
+    0,
+    0
+   ]
+  },
+  "I04_truncated": {
+   "description": "truncated Index",
+   "sha256": "b5881a340375ee15c9d42222e0f4e93825f75e5191c97eab400a5dcf34625536",
+   "expect": [
+    "reject",
+    "protocol_error",
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "captured": {
+  "1.27.2-S4a-cluster.bin": {
+   "sha256": "d85dd3c43f57433c4efc0a940a9cf39b87662717ca74f6c88e0f261daf5fd421",
+   "compressed": true,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "1.27.2-S4b-cluster.bin": {
+   "sha256": "fff5da52988549460cb2f09c9cc9879af5039e15e769a824de99c0253db9fe18",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "1.27.2-S5b-cluster.bin": {
+   "sha256": "b8515b667042f6d9396905ddb9c6b323de2d58dc276f41fb95a87fde75ea2642",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "1.27.2-S5c-cluster.bin": {
+   "sha256": "e61533564f7a65042b9819bca53cd9d4f6871e95ce237b3660330d1157402e48",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "2.1.2-S4a-cluster.bin": {
+   "sha256": "207604a13b00a252f7983e1edb2bcf5af71a5ef1fc7bab557fc721201fcf6f43",
+   "compressed": true,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "2.1.2-S4b-cluster.bin": {
+   "sha256": "8b6cb15f8892990ec059521153d7a0afbce07bea914bd4ce766c2975b220181a",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "2.1.2-S5b-cluster.bin": {
+   "sha256": "435268da86bf139dd101c0d2b26f0e5312cdc76ea42406f0bc7c31a3276c07b6",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  },
+  "2.1.2-S5c-cluster.bin": {
+   "sha256": "ab8db15c2651b6d7da6186fa0ea4e443935031d6479a8a9cd26fe4b4dc6c7a06",
+   "compressed": false,
+   "expect": [
+    "accept",
+    ""
+   ]
+  }
+ }
+}

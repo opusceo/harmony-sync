@@ -1,0 +1,7 @@
+{
+  "modelVersion": "6.0.1",
+  "name": "harmony-sync",
+  "version": "1.0.0",
+  "description": "Harmony Sync HAR + lab/prod HAPs",
+  "dependencies": {}
+}

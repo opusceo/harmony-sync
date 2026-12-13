@@ -1,0 +1,21 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {},
+  "targets": [
+    {
+      "name": "default"
+    }
+  ],
+  "buildOptionSet": [
+    {
+      "name": "release",
+      "nativeLib": {
+        "filter": {
+          "excludes": [
+            "**/x86_64/*.so"
+          ]
+        }
+      }
+    }
+  ]
+}

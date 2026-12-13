@@ -1,0 +1,4 @@
+# E-E5 R15 (F12): Syncthing A shares the folder with a third device. Expected: refused (PEER_IDENTITY) after its ClusterConfig, before
+# our Index; no data; one connection only (no retry), counted independently by the relay in mode 'pass'.
+gen t1 epoch=1 bs=131072 t.bin:200000:101
+serve t1 target=relay idle=15000

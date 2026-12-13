@@ -1,0 +1,59 @@
+{
+  "app": {
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "bundleName": "org.harmonysync.probe",
+        "compileSdkVersion": 23,
+        "compatibleSdkVersion": 23,
+        "runtimeOS": "OpenHarmony"
+      },
+      {
+        "name": "prod",
+        "bundleName": "org.harmonysync.app",
+        "compileSdkVersion": 23,
+        "compatibleSdkVersion": 23,
+        "runtimeOS": "OpenHarmony"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "core",
+      "srcPath": "./core"
+    },
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "entry_prod",
+      "srcPath": "./entry_prod",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "prod"
+          ]
+        }
+      ]
+    }
+  ]
+}

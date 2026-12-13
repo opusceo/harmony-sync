@@ -1,0 +1,11 @@
+# E-E2: block sizes 128 KiB, 256 KiB, 512 KiB, 1 MiB. One generation per size (one block size per generation), each a file of
+# 3 x B + 777 B under its own name. A new generation's Index replaces the previous one; earlier files stay on the peer (not deleted:
+# absence from an Index is not a deletion). Default DEFAULT_BLOCK_SIZE is unchanged; the size is a lab parameter of the plan.
+gen b128 epoch=1 bs=131072 f128.bin:393993:128
+serve b128 idle=15000
+gen b256 epoch=2 bs=262144 f256.bin:787209:256
+serve b256 idle=15000
+gen b512 epoch=3 bs=524288 f512.bin:1573641:512
+serve b512 idle=15000
+gen b1m epoch=4 bs=1048576 f1m.bin:3146505:1024
+serve b1m idle=15000

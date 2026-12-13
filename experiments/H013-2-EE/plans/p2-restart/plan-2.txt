@@ -1,0 +1,5 @@
+# P2 launch 2 (a NEW process): a.bin unchanged (the lab keeps the file on disk, same mtime), b.bin grows to 400000 bytes with the same
+# byte stream (block 0 equal, blocks 1..3 new). Expected: a keeps {short:1} and no block of it is requested; b gets {short:2} and only
+# its 3 new blocks are requested.
+gen g2 epoch=2 bs=131072 a.bin:300000:61 b.bin:400000:62
+serve g2 idle=15000

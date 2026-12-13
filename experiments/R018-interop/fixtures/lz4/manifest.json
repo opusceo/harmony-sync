@@ -1,0 +1,799 @@
+{
+ "C01_cluster_plain": {
+  "description": "control: uncompressed ClusterConfig",
+  "bytes": 230,
+  "sha256": "be8aad4ce1ae0bc115c551e14b7c8a093d34553a49c4b96811bbc636cff484e4",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "accept",
+    ""
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "C02_index_plain": {
+  "description": "control: uncompressed Index (40 files)",
+  "bytes": 3380,
+  "sha256": "9a7b0e2e3723b62471705f57dd0ec827d64fac45b422b9f408e842e04d6adb81",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "accept",
+    ""
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "L01_cluster_lz4": {
+  "description": "valid LZ4 ClusterConfig",
+  "bytes": 227,
+  "sha256": "db299cf78f406604e0ee03c33af2268883bab351dcc76bf29574feb1f4c7c311",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "L02_index_lz4": {
+  "description": "valid LZ4 Index (40 files)",
+  "bytes": 805,
+  "sha256": "74f1e627045e4802c0dcfbe3577331ec6f9c4ac29595b1177a91df4202d7cf0d",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "L03_literals_only": {
+  "description": "valid LZ4 block consisting of one literal run (stored, no matches)",
+  "bytes": 3401,
+  "sha256": "0852c62a33855322b3834f35adb8f4ff0317031e997de2d4b2075bc61c881b1c",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "L04_rle_overlap": {
+  "description": "valid LZ4 whose matches overlap (offset 1) - exercises overlap-safe copy",
+  "bytes": 40,
+  "sha256": "385dad17a6ef2bf1da2756d4d476037b2700ae50343a000dc61e37be4102b505",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "L05_response_lz4": {
+  "description": "valid LZ4 Response (legal; Syncthing never sends it in metadata mode)",
+  "bytes": 322,
+  "sha256": "6c0f9bd5c74c915a1de85ef4a073be181e9720c14707c4d04552f9eedbb4e26b",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "M01_body_empty": {
+  "description": "compression=LZ4 but empty body (no length prefix)",
+  "bytes": 8,
+  "sha256": "1e18409386c9d791ada1cf1df6071bc50ceac2bf6d7f895c6396d0488e880a11",
+  "expect": {
+   "syncthing_1.27.2": [
+    "panic?",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M02_prefix_short": {
+  "description": "LZ4 body of 3 bytes (incomplete length prefix)",
+  "bytes": 11,
+  "sha256": "7b50792159334f3a3495d9edd249867a959c61955d91f1da688956076074310d",
+  "expect": {
+   "syncthing_1.27.2": [
+    "panic?",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M03_block_empty": {
+  "description": "prefix says 100 bytes, block empty (reference: accepted as an EMPTY message - observed live)",
+  "bytes": 12,
+  "sha256": "18c904f31ba969b79b904059f7b039886d174d8bbe1e818c497e9d630f70e9bb",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "ref_laxity"
+   ]
+  }
+ },
+ "M04_truncated_literals": {
+  "description": "token announces 5 literals, 2 present",
+  "bytes": 15,
+  "sha256": "6b3b9e83a760a766968a58a0bca673507696714c7f64e22ed4e0766dd2bf59c1",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M05_truncated_offset": {
+  "description": "match offset cut after 1 byte",
+  "bytes": 15,
+  "sha256": "3bf52cdc89e0547d44395da57be9a42723de4e2a2f9a3d3a0ddea69fefeb76cf",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M06_zero_offset": {
+  "description": "match offset 0",
+  "bytes": 17,
+  "sha256": "a9442d158b3b60514e6529312bcc3f0c8fdcb034bc1f00a55eb11b54ffdb8359",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M07_offset_too_far": {
+  "description": "match offset points before start of output",
+  "bytes": 17,
+  "sha256": "783206d9349eef332638db790b4a73d2214a1499d0100f7f9778c6bdc6f85c20",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M08_prefix_too_small": {
+  "description": "declared size 10 bytes smaller than real output",
+  "bytes": 805,
+  "sha256": "42bc61f30c5e79d5ab03d4e290b2e0cda297f5a83e2b791b42e7a1880ff62a77",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M09_prefix_too_large": {
+  "description": "declared size 10 bytes larger than real output (reference accepts, we refuse)",
+  "bytes": 805,
+  "sha256": "f0feb094d197289808c0d9dcda82b6efdc68e8d5099e76536099c37d168f7ec6",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "ref_laxity"
+   ]
+  }
+ },
+ "M10_prefix_4GiB": {
+  "description": "declared size 0xFFFFFFFF, small valid block (1.27.2 allocates declared size)",
+  "bytes": 805,
+  "sha256": "931bb96d9931ca6bb0c93dc63f986f842d56528e28511cee1f3c615cf1b83812",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok-alloc",
+    "ref_laxity"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ },
+ "M11_index_bomb_4MiB": {
+  "description": "valid LZ4 that expands to 4 MiB Index (> our 2 MiB cap, legal for Syncthing)",
+  "bytes": 16489,
+  "sha256": "7f3803859279408275587eda88ddcb4fbdd416db04c224f7d1eebb3878c51d08",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ },
+ "M12_cluster_bomb_1MiB": {
+  "description": "valid LZ4 that expands to 1 MiB ClusterConfig (> our 64 KiB cap)",
+  "bytes": 4138,
+  "sha256": "3659d9be0c7bbc43cfafcaaa4f18e0df9510af7dab4abe7a3ab0ebd894746d56",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ },
+ "M13_wire_over_cap": {
+  "description": "literal-only LZ4 ClusterConfig, 70 KB on the wire (> 64 KiB cap)",
+  "bytes": 70292,
+  "sha256": "88e3ef4fd5c13beb03bb98cd48bf1d6fc3b705d0e85cb82996702894ea443732",
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ },
+ "M14_compression_2": {
+  "description": "header compression=2 (unknown)",
+  "bytes": 232,
+  "sha256": "8d049f701d7c386a1c268a74b8aa3343b90fcb61512de96ef007b573be76a738",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M15_trailing_byte": {
+  "description": "valid block followed by one stray byte",
+  "bytes": 228,
+  "sha256": "ac65a7ba815344c2ddbfa5b2427b48803012f0fd0fba20d090beed35eef83597",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "M16_stream_cut": {
+  "description": "valid frame truncated mid-body (stream ends)",
+  "bytes": 50,
+  "sha256": "e2e44e62f587596cef8c9fb40187d2a4e635724dd1e02793f1736246d73f9439",
+  "expect": {
+   "syncthing_1.27.2": [
+    "incomplete",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "incomplete",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "incomplete",
+    ""
+   ]
+  }
+ },
+ "M17_unknown_type": {
+  "description": "message type 9 with LZ4 (reference skips unknown types)",
+  "bytes": 229,
+  "sha256": "199163f4945be1de74f430d2771917e6da2daed5e44a9b2ba7da50f2528ff546",
+  "expect": {
+   "syncthing_1.27.2": [
+    "skip",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "skip",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "skip",
+    ""
+   ]
+  }
+ },
+ "M18_not_protobuf": {
+  "description": "valid LZ4 whose content is not a protobuf message",
+  "bytes": 16,
+  "sha256": "a8a492255195a12ee439089e98451e69fe598a6f2141748f4ce3b646634117b0",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "R01_resp_lz4_in_bound": {
+  "description": "compressed Response for an outstanding 128 KiB request (declared == block+overhead)",
+  "bytes": 544,
+  "sha256": "6dcb815fd6f19444c43a3d876c0dcf52bdeb48a3132e2ed3094fdf4d2c7fabf1",
+  "context": {
+   "expected_response_max": 131104
+  },
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "R02_resp_over_bound": {
+  "description": "compressed Response declaring 100 B more than the request allows",
+  "bytes": 545,
+  "sha256": "1f91f2cbf2464ed78bbc19bda217994991ce024d21bf388d1a7a73461c14132d",
+  "context": {
+   "expected_response_max": 131104
+  },
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ },
+ "R03_resp_unsolicited": {
+  "description": "compressed Response while no request is outstanding",
+  "bytes": 544,
+  "sha256": "6dcb815fd6f19444c43a3d876c0dcf52bdeb48a3132e2ed3094fdf4d2c7fabf1",
+  "context": {
+   "expected_response_max": -1
+  },
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "protocol_error"
+   ]
+  }
+ },
+ "R04_resp_plain": {
+  "description": "control: uncompressed Response for an outstanding request",
+  "bytes": 131086,
+  "sha256": "be6cfd974c27a22a98be9f3ed7fdd4bda2f0ef51d47c35c59efe2323cb72fd58",
+  "context": {
+   "expected_response_max": 131104
+  },
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "accept",
+    ""
+   ],
+   "harmony_target": [
+    "accept",
+    ""
+   ]
+  }
+ },
+ "R05_resp_prefix_mismatch": {
+  "description": "compressed Response whose prefix is 5 B larger than the real output",
+  "bytes": 544,
+  "sha256": "f87bb8f4d7939519180639556bfb0cb249459f1091e72a9585f788c3fb15543a",
+  "context": {
+   "expected_response_max": 131104
+  },
+  "expect": {
+   "syncthing_1.27.2": [
+    "ok",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "ok",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "ref_laxity"
+   ]
+  }
+ },
+ "U01_unknown_plain": {
+  "description": "unknown message type 9, uncompressed body",
+  "bytes": 18,
+  "sha256": "47d63dfaca77c59bbc82fbb3128d39afbdb669f026a350b829bc7950fb3973fb",
+  "expect": {
+   "syncthing_1.27.2": [
+    "skip",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "skip",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "skip",
+    ""
+   ]
+  }
+ },
+ "U02_unknown_lz4_garbage": {
+  "description": "unknown type 9 flagged LZ4 with an undecodable block: skipped WITHOUT decoding (reference decodes first and would close)",
+  "bytes": 17,
+  "sha256": "5a191961c737dad4cc4fa12f2f3e15665c8048b6c6dd697b1b074595961e1e54",
+  "expect": {
+   "syncthing_1.27.2": [
+    "error",
+    "protocol_error"
+   ],
+   "syncthing_2.1.2": [
+    "error",
+    "protocol_error"
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "skip",
+    ""
+   ]
+  }
+ },
+ "U03_unknown_type_huge": {
+  "description": "unknown message type 2^31",
+  "bytes": 15,
+  "sha256": "8b8e15f0b007749e52ac1fd777acbb969939c9d51ee7f237d316a2c5a550a310",
+  "expect": {
+   "syncthing_1.27.2": [
+    "skip",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "skip",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "skip",
+    ""
+   ]
+  }
+ },
+ "U04_unknown_over_cap": {
+  "description": "unknown type 9 with a 70 000 B body (> 64 KiB wire cap applies to unknown types too)",
+  "bytes": 70008,
+  "sha256": "5b38fd56942bcf728f0de05e0bb0bd4dca9e9f6a7adf155ea45611afa45513f6",
+  "expect": {
+   "syncthing_1.27.2": [
+    "skip",
+    ""
+   ],
+   "syncthing_2.1.2": [
+    "skip",
+    ""
+   ],
+   "harmony_today": [
+    "reject",
+    "unsupported"
+   ],
+   "harmony_target": [
+    "reject",
+    "client_limit"
+   ]
+  }
+ }
+}

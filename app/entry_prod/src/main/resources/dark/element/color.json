@@ -1,0 +1,24 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#F1F3F5" },
+    { "name": "app_background", "value": "#F1F3F5" },
+    { "name": "card_background", "value": "#FFFFFF" },
+    { "name": "nav_background", "value": "#F1F3F5" },
+    { "name": "text_primary", "value": "#182431" },
+    { "name": "text_secondary", "value": "#4A545F" },
+    { "name": "text_tertiary", "value": "#5E6872" },
+    { "name": "accent", "value": "#0A59F7" },
+    { "name": "accent_soft", "value": "#DCE7FE" },
+    { "name": "on_accent", "value": "#FFFFFF" },
+    { "name": "divider", "value": "#E0E3E6" },
+    { "name": "chip_neutral_bg", "value": "#E5E8EB" },
+    { "name": "status_ok_bg", "value": "#DDF4E4" },
+    { "name": "status_ok_text", "value": "#1A7B36" },
+    { "name": "status_warn_bg", "value": "#FFF6E5" },
+    { "name": "status_warn_text", "value": "#8A5A00" },
+    { "name": "status_error_bg", "value": "#FDE2E1" },
+    { "name": "status_error_text", "value": "#C42B21" },
+    { "name": "button_disabled_bg", "value": "#E5E8EB" },
+    { "name": "button_disabled_text", "value": "#4A545F" }
+  ]
+}

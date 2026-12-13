@@ -1,0 +1,8 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Harmony Sync lab HAP",
+  "dependencies": {
+    "@harmonysync/core": "file:../core"
+  }
+}

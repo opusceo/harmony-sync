@@ -1,0 +1,1220 @@
+{
+  "string": [
+    {
+      "name": "outcome_locale",
+      "value": "en"
+    },
+    {
+      "name": "module_desc",
+      "value": "Harmony Sync"
+    },
+    {
+      "name": "app_name",
+      "value": "Harmony Sync"
+    },
+    {
+      "name": "nav_overview",
+      "value": "概览"
+    },
+    {
+      "name": "nav_devices",
+      "value": "设备"
+    },
+    {
+      "name": "nav_backup",
+      "value": "备份"
+    },
+    {
+      "name": "nav_settings",
+      "value": "设置"
+    },
+    {
+      "name": "overview_title",
+      "value": "概览"
+    },
+    {
+      "name": "overview_subtitle",
+      "value": "就绪状态、连接与最近操作"
+    },
+    {
+      "name": "readiness_title",
+      "value": "应用状态"
+    },
+    {
+      "name": "readiness_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "readiness_initializing",
+      "value": "正在初始化"
+    },
+    {
+      "name": "readiness_ready",
+      "value": "就绪"
+    },
+    {
+      "name": "readiness_busy",
+      "value": "正在执行操作"
+    },
+    {
+      "name": "readiness_degraded",
+      "value": "已隔离，需要重启"
+    },
+    {
+      "name": "readiness_failed",
+      "value": "失败"
+    },
+    {
+      "name": "readiness_closed",
+      "value": "已关闭"
+    },
+    {
+      "name": "catalog_label",
+      "value": "目录"
+    },
+    {
+      "name": "catalog_ready",
+      "value": "就绪"
+    },
+    {
+      "name": "catalog_not_ready",
+      "value": "未就绪"
+    },
+    {
+      "name": "catalog_schema",
+      "value": "架构版本"
+    },
+    {
+      "name": "leases_label",
+      "value": "保留租约"
+    },
+    {
+      "name": "fs_label",
+      "value": "文件系统"
+    },
+    {
+      "name": "fs_ok",
+      "value": "正常"
+    },
+    {
+      "name": "fs_overdue",
+      "value": "已超时，需要重启"
+    },
+    {
+      "name": "connection_title",
+      "value": "连接"
+    },
+    {
+      "name": "connection_none",
+      "value": "未连接"
+    },
+    {
+      "name": "connection_busy",
+      "value": "正在执行操作"
+    },
+    {
+      "name": "connection_error",
+      "value": "连接失败"
+    },
+    {
+      "name": "connection_degraded",
+      "value": "状态不确定，需要重启"
+    },
+    {
+      "name": "connection_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "connection_hint",
+      "value": "在“设备”中配对电脑。Harmony Sync 仅在需要时连接。"
+    },
+    {
+      "name": "last_operation_title",
+      "value": "最近操作"
+    },
+    {
+      "name": "operation_none",
+      "value": "暂无操作"
+    },
+    {
+      "name": "operation_scanned",
+      "value": "扫描完成"
+    },
+    {
+      "name": "operation_failed",
+      "value": "操作失败"
+    },
+    {
+      "name": "operation_cancelled",
+      "value": "操作已取消"
+    },
+    {
+      "name": "operation_state_changed",
+      "value": "状态变更时间"
+    },
+    {
+      "name": "action_check_readiness",
+      "value": "检查就绪状态"
+    },
+    {
+      "name": "action_cancel",
+      "value": "取消操作"
+    },
+    {
+      "name": "action_refresh",
+      "value": "重新加载诊断信息"
+    },
+    {
+      "name": "action_cancel_available",
+      "value": "可以取消当前运行的操作。"
+    },
+    {
+      "name": "action_cancel_unavailable",
+      "value": "当前没有运行中的操作。"
+    },
+    {
+      "name": "restart_title",
+      "value": "需要重启"
+    },
+    {
+      "name": "restart_text",
+      "value": "同步核心报告状态不确定。请先重启 Harmony Sync 再继续操作。"
+    },
+    {
+      "name": "devices_title",
+      "value": "设备"
+    },
+    {
+      "name": "devices_subtitle",
+      "value": "已配对设备与本机"
+    },
+    {
+      "name": "devices_add_peer",
+      "value": "添加电脑"
+    },
+    {
+      "name": "devices_pair_button",
+      "value": "配对并验证"
+    },
+    {
+      "name": "devices_local_title",
+      "value": "我的设备"
+    },
+    {
+      "name": "devices_identity_none_title",
+      "value": "尚未创建设备身份"
+    },
+    {
+      "name": "devices_identity_none_text",
+      "value": "先创建本机设备 ID，再将其添加到电脑上的 Syncthing。"
+    },
+    {
+      "name": "devices_identity_create",
+      "value": "创建设备 ID"
+    },
+    {
+      "name": "devices_identity_id_label",
+      "value": "本机设备 ID"
+    },
+    {
+      "name": "devices_identity_corrupt_title",
+      "value": "设备身份已损坏"
+    },
+    {
+      "name": "devices_identity_corrupt_text",
+      "value": "系统不会自动替换。删除后会生成新的设备 ID，需要重新配对电脑。"
+    },
+    {
+      "name": "devices_identity_reset",
+      "value": "删除身份…"
+    },
+    {
+      "name": "devices_peer_title",
+      "value": "电脑"
+    },
+    {
+      "name": "devices_form_hint",
+      "value": "输入电脑 Syncthing 中显示的设备 ID、地址以及要备份到的文件夹 ID。该文件夹只能在本机和该电脑之间共享。"
+    },
+    {
+      "name": "field_device_id",
+      "value": "电脑设备 ID"
+    },
+    {
+      "name": "field_address",
+      "value": "地址（IP 或主机名）"
+    },
+    {
+      "name": "field_port",
+      "value": "端口"
+    },
+    {
+      "name": "field_folder",
+      "value": "Syncthing 文件夹 ID"
+    },
+    {
+      "name": "field_name",
+      "value": "电脑名称"
+    },
+    {
+      "name": "devices_peer_not_enrolled",
+      "value": "已配对，但尚未验证电脑证书。"
+    },
+    {
+      "name": "devices_enroll_button",
+      "value": "验证证书"
+    },
+    {
+      "name": "devices_peer_ready",
+      "value": "已验证。仅接受与此设备 ID 匹配的证书连接。"
+    },
+    {
+      "name": "devices_peer_corrupt_title",
+      "value": "已配对电脑记录已损坏"
+    },
+    {
+      "name": "devices_peer_remove",
+      "value": "移除电脑…"
+    },
+    {
+      "name": "devices_loading",
+      "value": "正在加载…"
+    },
+    {
+      "name": "devices_peer_needs_identity",
+      "value": "请先创建本机设备 ID。"
+    },
+    {
+      "name": "confirm_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm_delete",
+      "value": "删除"
+    },
+    {
+      "name": "confirm_remove",
+      "value": "移除"
+    },
+    {
+      "name": "confirm_identity_title",
+      "value": "删除设备身份？"
+    },
+    {
+      "name": "confirm_identity_text",
+      "value": "下次将创建新的设备 ID，所有已配对电脑都需要重新设置。"
+    },
+    {
+      "name": "confirm_peer_title",
+      "value": "移除已配对的电脑？"
+    },
+    {
+      "name": "confirm_peer_text",
+      "value": "将删除连接配置，之后可以重新配对。"
+    },
+    {
+      "name": "pair_err_device_id_invalid",
+      "value": "设备 ID 无效，请逐字符检查。"
+    },
+    {
+      "name": "pair_err_address_invalid",
+      "value": "地址无效，请输入不带 http:// 的 IP 地址或主机名。"
+    },
+    {
+      "name": "pair_err_port_invalid",
+      "value": "端口必须是 1 到 65535 之间的数字。"
+    },
+    {
+      "name": "pair_err_folder_invalid",
+      "value": "文件夹 ID 为空或无效。"
+    },
+    {
+      "name": "pair_err_name_invalid",
+      "value": "名称为空或无效。"
+    },
+    {
+      "name": "pair_err_identity_missing",
+      "value": "请先创建设备身份。"
+    },
+    {
+      "name": "pair_err_identity_corrupt",
+      "value": "设备身份已损坏。"
+    },
+    {
+      "name": "pair_err_self_pairing",
+      "value": "这是本机的设备 ID，请输入电脑的设备 ID。"
+    },
+    {
+      "name": "pair_err_peer_exists",
+      "value": "已配对一台电脑，请先移除。"
+    },
+    {
+      "name": "pair_err_peer_corrupt",
+      "value": "已配对电脑记录已损坏。"
+    },
+    {
+      "name": "pair_err_peer_not_ready",
+      "value": "没有可验证的已配对电脑。"
+    },
+    {
+      "name": "pair_err_fetch_failed",
+      "value": "无法连接到电脑。请检查：1) 电脑上的 Syncthing 正在运行；2) 手机与电脑在同一 Wi-Fi 下；3) 地址（不含 http://）与端口（通常为 22000）正确。"
+    },
+    {
+      "name": "pair_err_cert_mismatch",
+      "value": "电脑提供的证书与设备 ID 不匹配，已拒绝连接。请检查 ID 和地址。"
+    },
+    {
+      "name": "pair_err_cert_invalid",
+      "value": "无法读取电脑证书。"
+    },
+    {
+      "name": "pair_err_store_failed",
+      "value": "保存记录失败。"
+    },
+    {
+      "name": "features_title",
+      "value": "暂不可用"
+    },
+    {
+      "name": "feature_scan",
+      "value": "扫描"
+    },
+    {
+      "name": "feature_scan_reason",
+      "value": "此页面不支持启动扫描。"
+    },
+    {
+      "name": "feature_backup",
+      "value": "备份"
+    },
+    {
+      "name": "feature_backup_reason",
+      "value": "此版本已关闭发送功能，但可以先选择文件夹。"
+    },
+    {
+      "name": "unavailable_badge",
+      "value": "不可用"
+    },
+    {
+      "name": "backup_title",
+      "value": "备份"
+    },
+    {
+      "name": "backup_subtitle",
+      "value": "手动单向备份单个文件夹"
+    },
+    {
+      "name": "backup_empty_title",
+      "value": "暂无备份任务"
+    },
+    {
+      "name": "backup_empty_text",
+      "value": "请选择用于手动备份的文件夹。"
+    },
+    {
+      "name": "backup_schedule_button",
+      "value": "定时备份"
+    },
+    {
+      "name": "backup_schedule_reason",
+      "value": "备份需要手动启动。"
+    },
+    {
+      "name": "backup_planned_title",
+      "value": "计划来源"
+    },
+    {
+      "name": "backup_planned_photos",
+      "value": "照片"
+    },
+    {
+      "name": "backup_planned_folder",
+      "value": "所选文件夹"
+    },
+    {
+      "name": "backup_planned_badge",
+      "value": "计划中"
+    },
+    {
+      "name": "backup_planned_note",
+      "value": "可选择一个源文件夹。"
+    },
+    {
+      "name": "settings_title",
+      "value": "设置"
+    },
+    {
+      "name": "settings_subtitle",
+      "value": "安全诊断、版本与重启信息"
+    },
+    {
+      "name": "diag_title",
+      "value": "诊断"
+    },
+    {
+      "name": "diag_state",
+      "value": "适配器状态"
+    },
+    {
+      "name": "diag_issue",
+      "value": "问题代码"
+    },
+    {
+      "name": "diag_summary",
+      "value": "摘要"
+    },
+    {
+      "name": "diag_restart",
+      "value": "需要重启"
+    },
+    {
+      "name": "diag_catalog",
+      "value": "目录"
+    },
+    {
+      "name": "diag_schema",
+      "value": "架构版本"
+    },
+    {
+      "name": "diag_leases",
+      "value": "保留租约"
+    },
+    {
+      "name": "diag_fs",
+      "value": "文件系统"
+    },
+    {
+      "name": "diag_last_transition",
+      "value": "最近状态变更"
+    },
+    {
+      "name": "diag_last_outcome",
+      "value": "最近操作结果"
+    },
+    {
+      "name": "value_yes",
+      "value": "是"
+    },
+    {
+      "name": "value_no",
+      "value": "否"
+    },
+    {
+      "name": "settings_version_title",
+      "value": "应用"
+    },
+    {
+      "name": "settings_version_name",
+      "value": "版本"
+    },
+    {
+      "name": "settings_language_title",
+      "value": "语言"
+    },
+    {
+      "name": "settings_language_value",
+      "value": "跟随系统语言"
+    },
+    {
+      "name": "settings_restart_title",
+      "value": "重启"
+    },
+    {
+      "name": "settings_restart_needed",
+      "value": "继续任何操作前需要先重启应用。"
+    },
+    {
+      "name": "settings_restart_ok",
+      "value": "无需重启。"
+    },
+    {
+      "name": "state_uninitialized",
+      "value": "未初始化"
+    },
+    {
+      "name": "state_initializing",
+      "value": "初始化中"
+    },
+    {
+      "name": "state_ready",
+      "value": "就绪"
+    },
+    {
+      "name": "state_scanning",
+      "value": "扫描中"
+    },
+    {
+      "name": "state_transferring",
+      "value": "传输中"
+    },
+    {
+      "name": "state_cancelling",
+      "value": "正在取消"
+    },
+    {
+      "name": "state_closing",
+      "value": "正在关闭"
+    },
+    {
+      "name": "state_closed",
+      "value": "已关闭"
+    },
+    {
+      "name": "state_degraded_quarantine",
+      "value": "已隔离"
+    },
+    {
+      "name": "state_failed",
+      "value": "失败"
+    },
+    {
+      "name": "issue_none",
+      "value": "无问题"
+    },
+    {
+      "name": "issue_not_initialized",
+      "value": "适配器未初始化"
+    },
+    {
+      "name": "issue_already_running",
+      "value": "已有操作正在运行"
+    },
+    {
+      "name": "issue_adapter_closed",
+      "value": "适配器正在关闭或已关闭"
+    },
+    {
+      "name": "issue_catalog_open_failed",
+      "value": "打开目录失败"
+    },
+    {
+      "name": "issue_catalog_uncertain",
+      "value": "目录状态不确定"
+    },
+    {
+      "name": "issue_lease_busy",
+      "value": "同步生命周期正忙"
+    },
+    {
+      "name": "issue_lease_uncertain",
+      "value": "租约状态不确定"
+    },
+    {
+      "name": "issue_fs_timeout_quarantine",
+      "value": "文件系统超时"
+    },
+    {
+      "name": "issue_fs_uncertain",
+      "value": "文件系统状态不确定"
+    },
+    {
+      "name": "issue_config_missing",
+      "value": "缺少同步配置"
+    },
+    {
+      "name": "issue_config_invalid",
+      "value": "设备身份或已配对设备记录无效"
+    },
+    {
+      "name": "issue_network_failed",
+      "value": "网络操作失败"
+    },
+    {
+      "name": "issue_tls_rejected",
+      "value": "对端证书被拒绝"
+    },
+    {
+      "name": "issue_cluster_refused",
+      "value": "对端文件夹设置未被接受：文件夹只能在本机与该电脑间共享"
+    },
+    {
+      "name": "issue_cancelled",
+      "value": "操作已取消"
+    },
+    {
+      "name": "issue_restart_required",
+      "value": "需要重启"
+    },
+    {
+      "name": "issue_internal_error",
+      "value": "内部错误"
+    },
+    {
+      "name": "summary_uninitialized",
+      "value": "未初始化"
+    },
+    {
+      "name": "summary_initializing",
+      "value": "正在初始化目录"
+    },
+    {
+      "name": "summary_scanning",
+      "value": "正在扫描"
+    },
+    {
+      "name": "summary_transferring",
+      "value": "正在传输"
+    },
+    {
+      "name": "summary_closing",
+      "value": "正在关闭"
+    },
+    {
+      "name": "summary_closed",
+      "value": "适配器已关闭"
+    },
+    {
+      "name": "summary_ready",
+      "value": "就绪"
+    },
+    {
+      "name": "summary_not_initialized",
+      "value": "适配器未初始化"
+    },
+    {
+      "name": "summary_already_running",
+      "value": "已有操作正在运行"
+    },
+    {
+      "name": "summary_adapter_closed",
+      "value": "适配器正在关闭或已关闭"
+    },
+    {
+      "name": "summary_catalog_open_failed",
+      "value": "打开目录失败"
+    },
+    {
+      "name": "summary_catalog_uncertain",
+      "value": "目录状态不确定，需要重启"
+    },
+    {
+      "name": "summary_lease_busy",
+      "value": "同步生命周期正忙"
+    },
+    {
+      "name": "summary_lease_uncertain",
+      "value": "租约状态不确定，需要重启"
+    },
+    {
+      "name": "summary_fs_timeout_quarantine",
+      "value": "文件系统超时，需要重启"
+    },
+    {
+      "name": "summary_fs_uncertain",
+      "value": "文件系统状态不确定，需要重启"
+    },
+    {
+      "name": "summary_config_missing",
+      "value": "缺少同步配置"
+    },
+    {
+      "name": "summary_config_invalid",
+      "value": "设备身份或已配对记录无效，请检查电脑设置"
+    },
+    {
+      "name": "summary_network_failed",
+      "value": "网络操作失败"
+    },
+    {
+      "name": "summary_tls_rejected",
+      "value": "对端证书被拒绝"
+    },
+    {
+      "name": "summary_cluster_refused",
+      "value": "对端文件夹设置未被接受。该文件夹只能在本机与该电脑间共享。"
+    },
+    {
+      "name": "summary_cancelled",
+      "value": "操作已取消"
+    },
+    {
+      "name": "summary_restart_required",
+      "value": "需要重启"
+    },
+    {
+      "name": "summary_internal_error",
+      "value": "内部错误"
+    },
+    {
+      "name": "catalog_uncertain",
+      "value": "不确定"
+    },
+    {
+      "name": "connection_catalog",
+      "value": "目录错误，非网络问题"
+    },
+    {
+      "name": "connection_local",
+      "value": "本地问题，无法判断连接"
+    },
+    {
+      "name": "value_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "operation_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "diag_unavailable",
+      "value": "暂无诊断信息。"
+    },
+    {
+      "name": "settings_restart_unknown",
+      "value": "无诊断信息时无法判断是否需要重启。"
+    },
+    {
+      "name": "backup_folder_title",
+      "value": "文件夹"
+    },
+    {
+      "name": "folder_selected",
+      "value": "已选择文件夹，访问权限已确认"
+    },
+    {
+      "name": "folder_none",
+      "value": "尚未选择文件夹"
+    },
+    {
+      "name": "folder_revoked",
+      "value": "文件夹访问权限已失效，请重新选择。"
+    },
+    {
+      "name": "folder_uncertain",
+      "value": "文件夹访问状态不确定，请重启应用。"
+    },
+    {
+      "name": "folder_record_bad",
+      "value": "无法读取文件夹记录。"
+    },
+    {
+      "name": "backup_history_full",
+      "value": "已记录的历史文件夹过多，请先清除再选择新文件夹。"
+    },
+    {
+      "name": "backup_choose",
+      "value": "选择文件夹"
+    },
+    {
+      "name": "backup_status_title",
+      "value": "最近一次备份"
+    },
+    {
+      "name": "backup_phase_idle",
+      "value": "尚未开始备份"
+    },
+    {
+      "name": "backup_phase_running",
+      "value": "正在备份"
+    },
+    {
+      "name": "backup_phase_cancelling",
+      "value": "已请求取消，等待当前步骤结束。"
+    },
+    {
+      "name": "backup_phase_cancelled",
+      "value": "已取消"
+    },
+    {
+      "name": "backup_phase_offered",
+      "value": "已向设备提供文件列表，详情见下方。"
+    },
+    {
+      "name": "backup_phase_failed",
+      "value": "备份未运行"
+    },
+    {
+      "name": "backup_phase_busy",
+      "value": "另一项操作正在进行"
+    },
+    {
+      "name": "backup_phase_uncertain",
+      "value": "结果不确定，请重启应用。"
+    },
+    {
+      "name": "backup_phase_restart",
+      "value": "下次备份前请先重启应用。"
+    },
+    {
+      "name": "advice_restart",
+      "value": "请重启应用，系统不会自动重试。"
+    },
+    {
+      "name": "advice_retry",
+      "value": "您可以重新手动启动备份。"
+    },
+    {
+      "name": "advice_generation_full",
+      "value": "备份历史已满（16 代，含已丢弃尝试）。重试无效，请保留应用数据并联系支持。"
+    },
+    {
+      "name": "advice_fix",
+      "value": "请先检查文件夹或已配对设备。"
+    },
+    {
+      "name": "backup_sending_disabled",
+      "value": "此版本已关闭发送功能，暂无法启动备份。"
+    },
+    {
+      "name": "backup_start",
+      "value": "立即备份"
+    },
+    {
+      "name": "backup_cancel",
+      "value": "取消备份"
+    },
+    {
+      "name": "backup_grants_title",
+      "value": "文件夹访问权限"
+    },
+    {
+      "name": "backup_grants_known",
+      "value": "先前已授权的文件夹数：%d"
+    },
+    {
+      "name": "backup_forget_known",
+      "value": "清除先前文件夹权限"
+    },
+    {
+      "name": "backup_forget_known_confirm",
+      "value": "将放弃所有先前文件夹的访问权限，不会删除任何文件。"
+    },
+    {
+      "name": "backup_forget_current",
+      "value": "停止备份此文件夹"
+    },
+    {
+      "name": "backup_forget_current_confirm",
+      "value": "将放弃当前文件夹的访问权限，不会删除任何文件。"
+    },
+    {
+      "name": "backup_forget_action",
+      "value": "放弃权限"
+    },
+    {
+      "name": "backup_grants_note",
+      "value": "移除访问权限不会删除任何文件。"
+    },
+    {
+      "name": "picker_confirm_title",
+      "value": "确认文件夹选择"
+    },
+    {
+      "name": "picker_confirm_body",
+      "value": "使用所选文件夹进行备份？"
+    },
+    {
+      "name": "picker_confirm_accept",
+      "value": "使用文件夹"
+    },
+    {
+      "name": "devices_copy_hint",
+      "value": "长按设备 ID 可复制到本机剪贴板。二维码仅包含设备 ID。"
+    },
+    {
+      "name": "owner_ready",
+      "value": "就绪"
+    },
+    {
+      "name": "owner_busy",
+      "value": "操作中"
+    },
+    {
+      "name": "owner_checking",
+      "value": "检查状态"
+    },
+    {
+      "name": "owner_closing",
+      "value": "正在关闭"
+    },
+    {
+      "name": "owner_quarantined",
+      "value": "需要重启"
+    },
+    {
+      "name": "history_loading",
+      "value": "正在读取上次保存的结果"
+    },
+    {
+      "name": "history_none",
+      "value": "暂无备份记录"
+    },
+    {
+      "name": "history_corrupt",
+      "value": "保存的结果已损坏"
+    },
+    {
+      "name": "history_interrupted",
+      "value": "上次进程在完成前结束"
+    },
+    {
+      "name": "history_unreadable",
+      "value": "无法读取保存的结果"
+    },
+    {
+      "name": "history_uncertain",
+      "value": "读取结果不确定，需要重启"
+    },
+    {
+      "name": "history_restored",
+      "value": "上次保存的结果（此处不识别接收方）"
+    },
+    {
+      "name": "device_id_copy",
+      "value": "复制 ID"
+    },
+    {
+      "name": "device_id_copied",
+      "value": "已复制设备 ID"
+    },
+    {
+      "name": "device_id_copy_failed",
+      "value": "复制失败，请重试"
+    },
+    {
+      "name": "overview_guide_title",
+      "value": "快速开始"
+    },
+    {
+      "name": "overview_step_done",
+      "value": "已完成"
+    },
+    {
+      "name": "overview_step_todo",
+      "value": "待完成"
+    },
+    {
+      "name": "overview_step_ready",
+      "value": "已就绪"
+    },
+    {
+      "name": "overview_step_pair_title",
+      "value": "配对电脑"
+    },
+    {
+      "name": "overview_step_pair_action",
+      "value": "打开设备"
+    },
+    {
+      "name": "overview_step_folder_title",
+      "value": "选择要备份的文件夹"
+    },
+    {
+      "name": "overview_step_folder_action",
+      "value": "打开备份"
+    },
+    {
+      "name": "overview_step_backup_title",
+      "value": "运行首次备份"
+    },
+    {
+      "name": "overview_step_backup_action",
+      "value": "前往备份"
+    },
+    {
+      "name": "overview_last_backup_none",
+      "value": "暂无备份记录"
+    },
+    {
+      "name": "devices_quick_guide",
+      "value": "1. 在电脑 Syncthing 中复制或扫描此 ID。2. 然后在下方添加电脑。"
+    },
+    {
+      "name": "field_device_id_placeholder",
+      "value": "AAAAAAA-BBBBBBB-..."
+    },
+    {
+      "name": "field_device_id_hint",
+      "value": "Syncthing → 操作 → 显示 ID"
+    },
+    {
+      "name": "field_address_placeholder",
+      "value": "例如 192.168.1.10"
+    },
+    {
+      "name": "field_address_hint",
+      "value": "局域网 IP 地址或主机名（不含 http://）"
+    },
+    {
+      "name": "field_port_placeholder",
+      "value": "22000"
+    },
+    {
+      "name": "field_port_hint",
+      "value": "Syncthing 默认同步端口为 22000"
+    },
+    {
+      "name": "field_folder_placeholder",
+      "value": "例如 abcde-12345"
+    },
+    {
+      "name": "field_folder_hint",
+      "value": "Syncthing 共享文件夹设置中的文件夹 ID"
+    },
+    {
+      "name": "field_name_placeholder",
+      "value": "例如 我的笔记本"
+    },
+    {
+      "name": "field_name_hint",
+      "value": "用于识别此电脑的任意名称"
+    },
+    {
+      "name": "settings_beta_title",
+      "value": "内测版说明"
+    },
+    {
+      "name": "settings_beta_notice",
+      "value": "仅支持单文件夹手动单向备份（不含子文件夹）。请仅使用测试数据。"
+    },
+    {
+      "name": "settings_diag_section_title",
+      "value": "技术诊断（供支持人员使用）"
+    },
+    {
+      "name": "settings_diag_expand",
+      "value": "展开"
+    },
+    {
+      "name": "settings_diag_collapse",
+      "value": "收起"
+    },
+    {
+      "name": "nav_back",
+      "value": "← 返回"
+    },
+    {
+      "name": "home_intro",
+      "value": "通过家庭 Wi-Fi 将手机中的单个文件夹直接备份到电脑，无需云端。"
+    },
+    {
+      "name": "home_peer_verified",
+      "value": "已验证，准备接收"
+    },
+    {
+      "name": "home_peer_missing_hint",
+      "value": "将手机连接到电脑上运行的 Syncthing。"
+    },
+    {
+      "name": "home_peer_setup",
+      "value": "设置电脑"
+    },
+    {
+      "name": "home_peer_manage",
+      "value": "管理电脑"
+    },
+    {
+      "name": "home_folder_hint",
+      "value": "选择一个不含子文件夹的文件夹。不会删除或修改手机上的任何文件。"
+    },
+    {
+      "name": "backup_change_folder",
+      "value": "更换文件夹"
+    },
+    {
+      "name": "home_need_peer",
+      "value": "请先在第 1 步配对电脑。"
+    },
+    {
+      "name": "home_need_folder",
+      "value": "请先在第 2 步选择要备份的文件夹。"
+    },
+    {
+      "name": "home_keep_screen_on",
+      "value": "传输期间请保持应用在前台并点亮屏幕。"
+    },
+    {
+      "name": "home_verify_on_pc",
+      "value": "请在电脑的 Syncthing 或目标文件夹中确认文件已送达。"
+    },
+    {
+      "name": "home_syncthing_help_title",
+      "value": "电脑上还没有安装 Syncthing？"
+    },
+    {
+      "name": "home_syncthing_help_body",
+      "value": "1. 前往 syncthing.net 免费下载 Syncthing（支持 Windows / macOS / Linux，内测支持 1.27.2 或 2.1.2）。\n2. 将手机和电脑连接到同一家庭 Wi-Fi。\n3. 在 Syncthing 中添加本机 ID，并创建一个仅与此手机共享的“仅接收”空文件夹。"
+    },
+    {
+      "name": "devices_done_back",
+      "value": "完成，返回备份"
+    },
+    {
+      "name": "devices_where_to_find_title",
+      "value": "在电脑哪里查看这些信息？"
+    },
+    {
+      "name": "devices_where_to_find_body",
+      "value": "• 电脑 ID：Syncthing → 操作 → 显示 ID\n• 地址 (IP)：Windows: ipconfig (IPv4) · Linux: hostname -I · macOS: 设置 → Wi-Fi\n• 端口：通常为 22000（不是网页端口 8384）\n• 文件夹 ID：Syncthing → 点击文件夹 → 编辑 → 文件夹 ID"
+    },
+    {
+      "name": "devices_paste_ok",
+      "value": "已从剪贴板粘贴 ID"
+    },
+    {
+      "name": "devices_paste_empty",
+      "value": "剪贴板为空"
+    },
+    {
+      "name": "devices_paste_failed",
+      "value": "无法读取剪贴板"
+    },
+    {
+      "name": "settings_faq_title",
+      "value": "使用指南与常见问题"
+    },
+    {
+      "name": "faq_q1",
+      "value": "在哪里下载电脑版 Syncthing？"
+    },
+    {
+      "name": "faq_a1",
+      "value": "在 syncthing.net 免费下载（支持 Windows、macOS、Linux）。电脑默认未预装，内测支持 1.27.2 和 2.1.2 版本。"
+    },
+    {
+      "name": "faq_q2",
+      "value": "应用会删除手机上的文件吗？"
+    },
+    {
+      "name": "faq_a2",
+      "value": "不会。备份严格为手机到电脑的单向传输，即使移除文件夹权限也不会删除任何文件。"
+    },
+    {
+      "name": "faq_q3",
+      "value": "文件会经过互联网或云端吗？"
+    },
+    {
+      "name": "faq_a3",
+      "value": "不会。文件直接通过您的家庭 Wi-Fi 在手机与电脑之间传输。"
+    },
+    {
+      "name": "faq_q4",
+      "value": "为什么备份时必须保持应用打开？"
+    },
+    {
+      "name": "faq_a4",
+      "value": "在内测版中，备份仅在前台运行。完成后请在电脑目标文件夹中确认文件已送达。"
+    },
+    {
+      "name": "devices_lan_title",
+      "value": "同一 Wi-Fi 下的电脑"
+    },
+    {
+      "name": "devices_lan_searching",
+      "value": "正在家庭 Wi-Fi 中搜索 Syncthing… 请确保电脑上的 Syncthing 正在运行。"
+    },
+    {
+      "name": "devices_lan_none",
+      "value": "当前无法自动搜索 Wi-Fi，请在下方手动填写。"
+    },
+    {
+      "name": "devices_lan_hint",
+      "value": "点击“填入信息”可自动填写设备 ID、地址和端口。请务必核对 ID 与电脑上一致。"
+    },
+    {
+      "name": "devices_lan_fill",
+      "value": "填入信息"
+    }
+  ]
+}

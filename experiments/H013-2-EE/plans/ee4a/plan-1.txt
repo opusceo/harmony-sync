@@ -1,0 +1,6 @@
+# E-E4A (R12, same process): through the host relay. The relay resets the first connection after 3 MiB of ENCRYPTED bytes towards
+# Syncthing (it knows nothing of BEP). 40 MiB file, peer window of outstanding requests 16 MiB (lab peer setting). Reconnect only if the first session's ownership was released (the executor stops otherwise).
+gen g1 epoch=1 bs=131072 big.bin:41943035:41
+serve g1 target=relay idle=15000
+pause g1 ms=3000
+serve g1 target=relay idle=15000

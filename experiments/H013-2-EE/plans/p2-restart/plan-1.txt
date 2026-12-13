@@ -1,0 +1,3 @@
+# P2 launch 1: a.bin (3 blocks) and b.bin (2 blocks) are versioned by the core (expected: both {short:1}) and served in full.
+gen g1 epoch=1 bs=131072 a.bin:300000:61 b.bin:200000:62
+serve g1 idle=15000

@@ -1,0 +1,14 @@
+# E-E5. Three classes kept apart:
+#  g1 R13: the source changes after our Index, before the first Request  -> generation refused (GENERATION_INVALID, no staging mark)
+#  g2 staging copy corrupted after our Index                             -> staging invalidated (GENERATION_INVALID, staging marked)
+#  g3 the synthetic host peer sends unauthorized requests                -> error Responses without data, session refused
+# (the third class, quarantine of an uncertain native state, is host-only: test_ee_lab.mjs ee5-quarantine; natively R-D10/S4)
+gen g1 epoch=1 bs=131072 a.bin:300000:61
+serve g1 idle=15000 hook=change-source:a.bin
+gen g2 epoch=2 bs=131072 one.bin:300000:71
+serve g2 idle=15000 hook=corrupt-staging:one.bin
+gen g3 epoch=3 bs=131072 u.bin:300000:81
+serve g3 target=synthetic idle=15000
+# g3 again, a second synthetic session (kinds2=size-2MiB): a request for 2 MiB, larger than any block and than the request limit, gets an
+# error Response without data (limit checked before any allocation)
+serve g3 target=synthetic idle=15000

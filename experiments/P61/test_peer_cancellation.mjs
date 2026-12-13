@@ -1,0 +1,12 @@
+import './test_identity_sync_crypto.mjs';
+import { loadCore } from '../H017-1/host_load.mjs';
+import { createHash, randomBytes } from 'node:crypto';
+import assert from 'node:assert/strict';
+let files=new Map(),tmp='',reads=0,writes=0,failWrite=false;
+globalThis.__peerFs={OpenMode:{CREATE:1,TRUNC:2,WRITE_ONLY:4},accessSync:p=>{reads++;return files.has(p)},readTextSync:p=>files.get(p),openSync:p=>({fd:1,path:p}),writeSync:(_f,b)=>{writes++;if(failWrite)throw Error('uncertain');tmp=Buffer.from(b).toString();return Buffer.byteLength(tmp)},fsyncSync:()=>{},closeSync:f=>files.set(f.path,tmp),renameSync:(a,b)=>{files.set(b,files.get(a));files.delete(a)},unlinkSync:p=>files.delete(p)};
+const kit={__shim_networkkit:'export const socket={};',__shim_basicserviceskit:'export const systemDateTime={};',__shim_arkts:`export const util={Base64Helper:class{decodeSync(s){return new Uint8Array(Buffer.from(s,'base64'));}},TextEncoder:class{encodeInto(s){return new TextEncoder().encode(s);}}};`,__shim_cryptoarchitecturekit:`export const cryptoFramework=globalThis.__syncCrypto;`,__shim_devicecertificatekit:`export const cert=globalThis.__syncCert;`,__shim_corefilekit:`export const fileIo=globalThis.__peerFs;`};
+const m=await loadCore(['NativeIdentity.ets','ConfigProvider.ets'],kit,['SyncSession']),o=m.ProcessOwner.getOrCreateProcessOwner(),a=o.attachAbility();assert.equal(o.checked(o.beginVerification(a)),true);
+const env=new m.OperationEnvelope.OperationEnvelope(o,a,()=>{}),store=m.NativeIdentity.createNativePeerStore(env,'/peer');
+const pending=store.load();const closing=o.detachAbility(a);assert.ok(closing);const next=o.attachAbility();assert.equal(o.beginVerification(next),undefined);
+const drain=env.drain();await assert.rejects(pending,/OWNER_CANCELLED/);assert.equal(await drain,true);assert.equal(o.finishClosing(closing),true);assert.ok(o.beginVerification(next));
+console.log('protected PeerStore cancellation waits for actual read completion and blocks next ability PASS');

@@ -1,0 +1,6 @@
+# E-E4A-hard (R12, same process): the relay resets the first connection IN the upward flow, after 3 MiB of encrypted bytes.
+# Expected by the PeerLink contract: a write in flight becomes uncertain -> restart required, no reconnect in this process (QUARANTINE).
+gen g1 epoch=1 bs=131072 big.bin:8388603:41
+serve g1 target=relay idle=15000
+pause g1 ms=3000
+serve g1 target=relay idle=15000

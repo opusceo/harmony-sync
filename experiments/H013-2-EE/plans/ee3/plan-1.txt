@@ -1,0 +1,11 @@
+# E-E3 (ED-M05): index identity and versions. s1 = first transfer; s2 = reconnect of the SAME generation (same index identity, same
+# Index, expected: nothing requested); s3 = new generation, a.bin changed (version 1 -> 2, new identity); s4 = new generation with the
+# same content as g2 (new identity, versions unchanged, expected: nothing requested).
+gen g1 epoch=1 bs=131072 a.bin:300000:21 b.bin:200000:22
+serve g1 idle=15000
+pause g1 ms=3000
+serve g1 idle=15000
+gen g2 epoch=2 bs=131072 a.bin:300000:31 b.bin:200000:22
+serve g2 idle=15000
+gen g3 epoch=3 bs=131072 a.bin:300000:31 b.bin:200000:22
+serve g3 idle=15000

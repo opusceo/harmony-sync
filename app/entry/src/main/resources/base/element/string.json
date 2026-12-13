@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Harmony Sync native probe"
+    },
+    {
+      "name": "app_name",
+      "value": "Harmony Sync Lab"
+    }
+  ]
+}

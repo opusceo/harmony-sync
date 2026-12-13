@@ -1,0 +1,4 @@
+# E-E4B launch 1 (40 MiB file): the host force-stops the app when Syncthing's temporary file holds 2 MiB of allocated data
+# (independent trigger; the temporary file is pre-sized to the full length, so its size is not used).
+gen g1 epoch=1 bs=131072 big.bin:41943035:51
+serve g1 idle=15000

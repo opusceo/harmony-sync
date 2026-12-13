@@ -1,0 +1,6 @@
+# E-E5 R14: a peer that stops reading. Real Syncthing behind the relay in mode 'freeze': after 3 MiB of the app's ciphertext the relay
+# stops reading the app's bytes (Syncthing's Requests still reach the app), so a native write of the app cannot settle and the write
+# deadline (sendMs 5000) really passes. After 15 s the relay reads again: the stuck write settles LATE, after the decision. Expected:
+# uncertain, quarantine, a late completion, no write started after the decision. Not a reset (that is E-E4 A-hard).
+gen s1 epoch=1 bs=131072 big.bin:8388603:91
+serve s1 target=relay idle=15000 observe=25000

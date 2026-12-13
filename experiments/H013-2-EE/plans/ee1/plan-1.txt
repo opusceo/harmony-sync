@@ -1,0 +1,4 @@
+# E-E1 (R11): the first transfer. One file of 1 block and one of 3 blocks (128 KiB blocks), one session; Syncthing never closes,
+# the session ends after 15 s without a Request (T6, outcome served/IDLE).
+gen g1 epoch=1 bs=131072 one.bin:100000:11 three.bin:300001:12
+serve g1 idle=15000

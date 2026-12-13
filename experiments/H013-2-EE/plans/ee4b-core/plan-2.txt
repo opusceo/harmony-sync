@@ -1,0 +1,7 @@
+# P1.1 E-E4B-core launch 2 (a new process): recovery runs, the lab caller adds NO guard; the kept old generation is handed to the
+# Responder against the real Syncthing (expected: refused by the core, BUDGET_GENERATION_STALE, transport untouched). Then a new
+# generation of THIS process is begun and served (expected: served, the peer's file equals the host synthesis).
+after-restart g1 epoch=1 policy=none
+serve-kept g1 epoch=1 idle=15000
+gen g2 epoch=2 bs=131072 small.bin:3000017:52
+serve g2 idle=15000

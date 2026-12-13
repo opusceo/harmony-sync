@@ -1,0 +1,98 @@
+{
+ "1.27.2-sendreceive.bin": {
+  "sender_dialect": "1.27.2",
+  "configured_role": "sendreceive",
+  "field3": 0,
+  "reads": {
+   "1.x bool": "not-sendonly",
+   "2.x enum": "sendreceive"
+  },
+  "harmony_today": "reject",
+  "sha256": "edbb95da8257ecee85ccbd19d0d28cbd053651944e393041f9edcd68150156c6"
+ },
+ "1.27.2-sendonly.bin": {
+  "sender_dialect": "1.27.2",
+  "configured_role": "sendonly",
+  "field3": 1,
+  "reads": {
+   "1.x bool": "sendonly",
+   "2.x enum": "sendonly"
+  },
+  "harmony_today": "accept",
+  "sha256": "fc6149c081cbd9c09f729fec3d75075b1a55ac1861b3b88b95807fb6206d9a23"
+ },
+ "1.27.2-receiveonly.bin": {
+  "sender_dialect": "1.27.2",
+  "configured_role": "receiveonly",
+  "field3": 0,
+  "reads": {
+   "1.x bool": "not-sendonly",
+   "2.x enum": "sendreceive"
+  },
+  "harmony_today": "reject",
+  "sha256": "edbb95da8257ecee85ccbd19d0d28cbd053651944e393041f9edcd68150156c6"
+ },
+ "2.1.2-sendreceive.bin": {
+  "sender_dialect": "2.1.2",
+  "configured_role": "sendreceive",
+  "field3": 0,
+  "reads": {
+   "1.x bool": "not-sendonly",
+   "2.x enum": "sendreceive"
+  },
+  "harmony_today": "reject",
+  "sha256": "edbb95da8257ecee85ccbd19d0d28cbd053651944e393041f9edcd68150156c6"
+ },
+ "2.1.2-sendonly.bin": {
+  "sender_dialect": "2.1.2",
+  "configured_role": "sendonly",
+  "field3": 0,
+  "reads": {
+   "1.x bool": "not-sendonly",
+   "2.x enum": "sendreceive"
+  },
+  "harmony_today": "reject",
+  "sha256": "edbb95da8257ecee85ccbd19d0d28cbd053651944e393041f9edcd68150156c6"
+ },
+ "2.1.2-receiveonly.bin": {
+  "sender_dialect": "2.1.2",
+  "configured_role": "receiveonly",
+  "field3": 0,
+  "reads": {
+   "1.x bool": "not-sendonly",
+   "2.x enum": "sendreceive"
+  },
+  "harmony_today": "reject",
+  "sha256": "edbb95da8257ecee85ccbd19d0d28cbd053651944e393041f9edcd68150156c6"
+ },
+ "hypothetical-sendonly.bin": {
+  "sender_dialect": "2.x type-advertising (hypothetical, not emitted by 2.1.2 source)",
+  "field3": 1,
+  "reads": {
+   "1.x bool": "sendonly",
+   "2.x enum": "sendonly"
+  },
+  "harmony_today": "accept",
+  "sha256": "fc6149c081cbd9c09f729fec3d75075b1a55ac1861b3b88b95807fb6206d9a23"
+ },
+ "hypothetical-receiveonly.bin": {
+  "sender_dialect": "2.x type-advertising (hypothetical, not emitted by 2.1.2 source)",
+  "field3": 2,
+  "reads": {
+   "1.x bool": "sendonly",
+   "2.x enum": "receiveonly"
+  },
+  "harmony_today": "reject",
+  "sha256": "0e7d03415ea4c1946c6fca1185234070592d097e6c37b46cbeeac5aa85e9e9de"
+ },
+ "hypothetical-receive-encrypted.bin": {
+  "sender_dialect": "2.x type-advertising (hypothetical, not emitted by 2.1.2 source)",
+  "field3": 3,
+  "reads": {
+   "1.x bool": "sendonly",
+   "2.x enum": "receive-encrypted"
+  },
+  "harmony_today": "reject",
+  "sha256": "27794f396e69899df0d5789a1bf886e79d49bbc5d369104124e8e9416e19a8e6"
+ }
+}

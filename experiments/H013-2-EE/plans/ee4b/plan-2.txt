@@ -1,0 +1,2 @@
+# E-E4B launch 2 (a new process): recovery runs; the old generation is NOT served (its source identity was never persisted).
+after-restart g1 epoch=1

@@ -1,0 +1,4 @@
+# E-E5 R16 / AC-ENC: Syncthing A's folder is encrypted (receiveencrypted with a password). Expected: refused (PEER_UNSUPPORTED_ENCRYPTED)
+# before our Index, no data, one connection only, the peer folder stays empty.
+gen c1 epoch=1 bs=131072 c.bin:200000:111
+serve c1 target=relay idle=15000

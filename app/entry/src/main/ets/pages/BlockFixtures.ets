@@ -1,0 +1,5 @@
+export const REQUEST:string='082a1208683030382d6c61621a17646f63732f50c599c3ad6c69c5a120f09f90b12e62696e20808008280332203608bca1e44ea6c4d268eb6db02260269892c0b42b86bbf1e77a6fa16c3c92824801';
+export const BOUNDARY:string='0880808080f8ffffffff011208683030382d6c61621a017820feffffffffffffff7f2801380148ffffffff07';
+export const RESPONSE:string='082a120378797a';
+export const ERROR:string='08ffffffffffffffffff011802';
+export const DEFAULT_ID:string='120178';

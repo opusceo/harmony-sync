@@ -1,0 +1,14 @@
+# E-E5 R17: configuration faults, each in its own session against the real Syncthing (relay in mode 'pass' counts the connections):
+#  pin-wrong        a real but different certificate pin -> TLS handshake, then OPEN_PIN_MISMATCH before Hello (no BEP byte written)
+#  pin-corrupt      31-byte pin -> the transport refuses before connect (OPEN_CONFIG_INVALID)
+#  pin-missing      empty pin   -> the same
+#  identity-missing our device ID empty    -> the Responder refuses before the transport (CONFIG_INVALID)
+#  identity-corrupt our device ID 31 bytes -> the same
+# then a control session without a fault (the setup itself works: served).
+gen p1 epoch=1 bs=131072 p.bin:200000:121
+serve p1 target=relay idle=15000 fault=pin-wrong
+serve p1 target=relay idle=15000 fault=pin-corrupt
+serve p1 target=relay idle=15000 fault=pin-missing
+serve p1 target=relay idle=15000 fault=identity-missing
+serve p1 target=relay idle=15000 fault=identity-corrupt
+serve p1 target=relay idle=15000

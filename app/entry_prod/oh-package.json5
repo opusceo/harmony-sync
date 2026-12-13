@@ -1,0 +1,8 @@
+{
+  "name": "entry_prod",
+  "version": "1.0.0",
+  "description": "Harmony Sync production shell HAP",
+  "dependencies": {
+    "@harmonysync/core": "file:../core"
+  }
+}

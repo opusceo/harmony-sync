@@ -1,0 +1,4 @@
+# P1.1 E-E4B-core launch 1 (40 MiB file): as E-E4B launch 1, and the generation is KEPT (descriptors + manifest input) before serving,
+# as a caller with a persisted source identity would keep it. The host force-stops the app when Syncthing's temporary file holds 2 MiB.
+gen g1 epoch=1 bs=131072 big.bin:41943035:51 keep=1
+serve g1 idle=15000
