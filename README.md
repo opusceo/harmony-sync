@@ -10,6 +10,13 @@ Back up one folder from a HarmonyOS phone to your computer over local Wi-Fi. Har
 
 [Volunteer through GitHub Issues](https://github.com/opusceo/harmony-sync/issues/new?template=volunteer.md). Share only your phone model and OS version. Wait for a private invitation before testing.
 
+<p>
+  <img src="docs/screenshots/backup-en.jpeg" width="245" alt="Backup before folder selection">
+  <img src="docs/screenshots/settings-en.jpeg" width="245" alt="Language and beta settings">
+</p>
+
+_OpenHarmony API 23 emulator · Isolated lab build · No folder selected_
+
 ## How it works
 
 1. Open **Backup → Set up computer**. Discovery can fill in connection details. Compare the full device ID with the computer before pairing. The client pins the TLS certificate.

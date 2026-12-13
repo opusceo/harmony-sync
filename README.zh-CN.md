@@ -12,6 +12,13 @@
 
 如果你有鸿蒙 NEXT 手机，电脑上安装了 Syncthing 1.27.2 或 2.1.2，欢迎[报名参加测试](https://github.com/opusceo/harmony-sync/issues/new?template=volunteer.md)。公开留言只需提供手机型号和系统版本。请勿上传设备 ID、日志、截图或联系方式。请等待私下邀请和安装确认。
 
+<p>
+  <img src="docs/screenshots/backup-zh.jpeg" width="245" alt="选择文件夹前的备份页面">
+  <img src="docs/screenshots/settings-zh.jpeg" width="245" alt="语言设置及内测说明">
+</p>
+
+_OpenHarmony API 23 模拟器截图 · 独立测试版本 · 尚未选择文件夹_
+
 ## 如何备份
 
 1. 首次启动默认为英文。在 **Settings → Language** 中选择简体中文。部分备份结果摘要仍显示英文。
