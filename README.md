@@ -2,6 +2,8 @@
 
 # Harmony Sync
 
+[![Host checks](https://github.com/opusceo/harmony-sync/actions/workflows/host.yml/badge.svg?branch=main)](https://github.com/opusceo/harmony-sync/actions/workflows/host.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![AtomGit mirror](https://img.shields.io/badge/mirror-AtomGit-c71d23)](https://atomgit.com/gcw_NydHJIdP/harmony-sync)
+
 [简体中文](README.zh-CN.md) · [Tester guide](docs/beta/EN.md) · [Česky](docs/beta/CS.md) · [Contributing](CONTRIBUTING.md)
 
 Back up one folder from a HarmonyOS phone to your computer over local Wi-Fi. Harmony Sync implements the [Syncthing Block Exchange Protocol](https://docs.syncthing.net/specs/bep-v1.html) in ArkTS. Files travel directly to your Syncthing peer without a cloud storage service or an embedded Go runtime.

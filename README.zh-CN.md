@@ -2,6 +2,8 @@
 
 # Harmony Sync
 
+[![Host checks](https://github.com/opusceo/harmony-sync/actions/workflows/host.yml/badge.svg?branch=main)](https://github.com/opusceo/harmony-sync/actions/workflows/host.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![AtomGit mirror](https://img.shields.io/badge/mirror-AtomGit-c71d23)](https://atomgit.com/gcw_NydHJIdP/harmony-sync)
+
 [English](README.md) · [中文内测指南](docs/beta/ZH.md) · [参与开发](CONTRIBUTING.md)
 
 通过家里的 Wi-Fi，把鸿蒙手机上的一个文件夹单向备份到电脑。Harmony Sync 使用 ArkTS 实现 [Syncthing 区块交换协议（BEP v1）](https://docs.syncthing.net/specs/bep-v1.html)，直接连接电脑上的 Syncthing。文件无需经过云端，也不需要在手机上运行 Go 内核。
